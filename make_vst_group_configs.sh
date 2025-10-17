@@ -1,4 +1,17 @@
 #!/usr/bin/env bash
+#
+# convert_rgb_16bit.sh
+#
+# Author: Niccolò Arecco
+# 
+# Description: 
+#   Read README
+#
+#
+# Dependencies:
+#   - awk
+#   - sed
+
 set -euo pipefail
 
 usage() {
